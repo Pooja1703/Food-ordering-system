@@ -1,0 +1,134 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crave House | Food Ordering</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <aside class="sidebar">
+        <div class="brand">
+            <div class="brand-icon">🍔</div>
+            <h2>Crave House</h2>
+            <p>Good food, good mood!</p>
+        </div>
+
+        <div class="sidebar-section">
+            <h3>MENU</h3>
+            <a href="#home" class="active">⌂ &nbsp; Home</a>
+            <a href="#menu">☷ &nbsp; Food Menu</a>
+            <a href="#order">🛒 &nbsp; Your Order</a>
+        </div>
+
+        <div class="sidebar-section">
+            <h3>EXPLORE</h3>
+            <a href="#about">♡ &nbsp; About Us</a>
+            <a href="#contact">✉ &nbsp; Contact</a>
+        </div>
+
+        <div class="sidebar-bottom">
+            <div class="offer-box">
+                <span>🎉 Special Offer</span>
+                <h3>Get 20% OFF</h3>
+                <p>On your first order!</p>
+            </div>
+        </div>
+    </aside>
+
+    <main class="main-content" id="home">
+
+        <header class="topbar">
+            <div class="search-box">
+                <span>⌕</span>
+                <input type="text" id="searchInput" placeholder="Search your favourite food...">
+            </div>
+
+            <div class="header-buttons">
+                <button class="outline-btn" onclick="openAuth('Signup')">Signup</button>
+                <button class="primary-btn" onclick="openAuth('Login')">Login</button>
+            </div>
+        </header>
+
+        <section class="hero">
+            <div class="hero-content">
+                <span class="hero-tag">WELCOME TO CRAVE HOUSE</span>
+                <h1>Delicious Food,<br>Delivered With Love.</h1>
+                <p>Fresh ingredients, amazing flavours and happiness in every bite.</p>
+                <a href="#menu" class="hero-btn">Explore Menu →</a>
+            </div>
+            <div class="hero-emoji">🍔</div>
+            <div class="hero-decoration">🍟</div>
+        </section>
+
+        <section class="categories">
+            <div>
+                <span class="section-label">DISCOVER YOUR TASTE</span>
+                <h2>What are you craving?</h2>
+            </div>
+            <p>Choose your favourite and enjoy!</p>
+        </section>
+
+        <section class="category-list">
+            <button class="category active" data-category="All">🍽️ All</button>
+            <button class="category" data-category="Main Course">🍕 Main Course</button>
+            <button class="category" data-category="Snacks">🍟 Snacks</button>
+            <button class="category" data-category="Desserts">🍰 Desserts</button>
+            <button class="category" data-category="Drinks">🥤 Drinks</button>
+        </section>
+
+        <section class="menu-section" id="menu">
+            <div class="menu-heading">
+                <div>
+                    <span class="section-label">OUR SPECIALITIES</span>
+                    <h2>Popular Dishes</h2>
+                </div>
+                <span id="foodCount">Loading...</span>
+            </div>
+
+            <div class="food-grid" id="foodGrid">
+                <p class="loading">Preparing your menu...</p>
+            </div>
+        </section>
+
+        <section class="order-section" id="order">
+            <div class="order-card">
+                <div>
+                    <span class="section-label">READY TO EAT?</span>
+                    <h2>Let's place your order!</h2>
+                    <p>Our chef is ready to prepare something delicious for you.</p>
+                </div>
+                <button class="primary-btn order-btn" id="orderButton">Place Order →</button>
+            </div>
+            <div id="orderStatus" class="order-status">
+                Your order updates will appear here.
+            </div>
+        </section>
+
+        <footer id="about">
+            <h2>Crave House 🍔</h2>
+            <p>Made with love. Served with happiness.</p>
+            <p id="contact">© 2026 Crave House. All rights reserved.</p>
+        </footer>
+
+    </main>
+
+    <div class="modal" id="authModal">
+        <div class="modal-content">
+            <button class="close-btn" onclick="closeAuth()">×</button>
+            <h2 id="authTitle">Welcome!</h2>
+            <p>Join the Crave House family.</p>
+            <input type="text" placeholder="Your name" id="authName">
+            <input type="email" placeholder="Email address" id="authEmail">
+            <input type="password" placeholder="Password" id="authPassword">
+            <button class="primary-btn modal-submit" onclick="submitAuth()">Continue</button>
+            <p id="authMessage"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
